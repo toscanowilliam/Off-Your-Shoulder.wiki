@@ -1,1 +1,1 @@
-Welcome to the Off-Your-Shoulder wiki!
+![](https://github.com/toscanowilliam/Off-Your-Shoulder/blob/master/Wireframes/Delete_Rant.png)
